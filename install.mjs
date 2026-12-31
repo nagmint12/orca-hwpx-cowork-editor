@@ -1,4 +1,4 @@
-// 스킬 설치와 제거. 사용자 폴더의 세 자리만 쓴다(<스킬> = build.json 의 skill: pptx-editor 또는 hwpx-editor).
+// 스킬 설치와 제거. 사용자 폴더의 세 자리만 쓴다(<스킬> = build.json 의 skill: hwpx-cowork-editor 또는 hwpx-cowork-editor-pptx).
 //   ~/.hwpx-editor/orca/<스킬>/<판>-<지문>/   편집 엔진(이 플러그인의 engine/ 과 편집 화면이 실은 엔진·글꼴을 실행하는 꼴로 조립한 것)
 //   ~/.agents/skills/<스킬>/                  스킬 글 — Codex·Gemini 등이 읽는다
 //   ~/.claude/skills/<스킬>/                  스킬 글 — Claude Code 가 읽는다

@@ -1,18 +1,18 @@
-# Hwpx Cowork 한글 편집기
+# Hwpx Cowork Editor
 
 Edit Korean Hangul (`.hwpx`) documents right in an Orca tab, and let the agents you run in Orca (Claude Code, Codex and others) read, edit and create them or convert a PDF to HWPX. Everything runs on your computer, with no server or sign-in.
 
 Orca 에서 HWPX 한글 문서를 **직접 고치고, AI 에게도 시키는** 플러그인입니다. 한글 프로그램이 필요 없고, 문서는 이 PC 안에서만 처리합니다.
 
 - **직접 고치기**: `.hwpx` 파일을 누르면 탭에서 바로 열립니다. `Ctrl+S`(macOS 는 `Cmd+S`)를 누르면 파일에 저장됩니다. 탭을 열어 둔 채 AI 가 파일을 고치면 새 내용으로 다시 열립니다.
-- **AI 에게 시키기**: 플러그인을 켜면 편집 스킬 `hwpx-editor` 이 저절로 설치됩니다. 설치한 뒤 **새로 연 AI 대화**부터 쓸 수 있습니다.
+- **AI 에게 시키기**: 플러그인을 켜면 편집 스킬 `hwpx-cowork-editor` 가 저절로 설치됩니다. 설치한 뒤 **새로 연 AI 대화**부터 쓸 수 있습니다.
 
 ## 설치
 
 Orca 의 **Settings → Plugins** 에서 이 저장소를 설치합니다. 명령으로는 다음과 같습니다.
 
 ```
-orca plugin install nagmint12/orca-hwpx-editor
+orca plugin install nagmint12/orca-hwpx-cowork-editor
 ```
 
 ## 이렇게 시켜 보세요
@@ -29,13 +29,13 @@ orca plugin install nagmint12/orca-hwpx-editor
 
 편집 화면은 격리된 틀에서 돌아 컴퓨터의 다른 파일에 접근하지 않습니다. AI 용 스킬을 설치하는 코드는 사용자 권한으로 돕니다. 하는 일은 다음뿐이고, 네트워크를 쓰지 않습니다.
 
-- 편집 엔진을 사용자 폴더의 `.hwpx-editor/orca/hwpx-editor/` 에 풉니다.
-- 스킬 글을 `.agents/skills/hwpx-editor/` 와 `.claude/skills/hwpx-editor/` 에 넣습니다. 같은 이름의 다른 스킬이 이미 있으면 건드리지 않습니다.
+- 편집 엔진을 사용자 폴더의 `.hwpx-editor/orca/hwpx-cowork-editor/` 에 풉니다.
+- 스킬 글을 `.agents/skills/hwpx-cowork-editor/` 와 `.claude/skills/hwpx-cowork-editor/` 에 넣습니다. 같은 이름의 다른 스킬이 이미 있으면 건드리지 않습니다.
 - 문서를 다루는 동안 AI 가 작업 폴더에 `.hwpx-editor/`(연 문서의 상태)와 `hwpx-formats/`(배운 서식)를, 사용자 폴더에 `.hwpx-editor/formats/`(배운 서식의 사본)를 만듭니다.
 
 ## 지우기
 
-**플러그인을 지우기 전에** 명령 팔레트에서 「한글 편집기: AI 스킬 제거」를 실행하세요. 플러그인만 지우면 스킬이 남습니다. 문서와 배운 서식은 지우지 않습니다.
+**플러그인을 지우기 전에** 명령 팔레트에서 「Hwpx Cowork Editor: AI 스킬 제거」를 실행하세요. 플러그인만 지우면 스킬이 남습니다. 문서와 배운 서식은 지우지 않습니다.
 
 ## 알아 둘 것
 

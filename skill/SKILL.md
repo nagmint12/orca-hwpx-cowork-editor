@@ -1,5 +1,5 @@
 ---
-name: hwpx-editor
+name: hwpx-cowork-editor
 description: 한글(HWPX·HWP) 문서를 읽고, 고치고, 새로 만들어 저장하고, PDF 를 한글 문서로 바꾼다. 보고서·계획서·공문의 문장·표·그림·서식·차례·캡션 수정, 쪽 수 맞추기, 서식 점검, 예시 문서의 서식(기관 서식)을 배워 보관하고 다시 쓰기에 쓴다. .hwpx·.hwp 파일이나 '한글 문서'·'한글 파일', 'PDF 를 한글로', '기관 서식'이 나오면 Python 으로 XML 을 직접 고치지 말고 이 스킬을 쓴다. PDF·DOCX 를 만드는 일에는 쓰지 않는다.
 ---
 
@@ -21,7 +21,7 @@ function hwpx { node "{{HWPX}}" @args }
 hwpx check
 ```
 
-`check` 가 `"ok": true` 면 그대로 진행한다. `ok` 가 `false` 면 나온 글을 사용자에게 그대로 알리고 멈춘다(Python 으로 대신 만들지는 사용자가 정한다). {{NO_NODE}} 엔진 파일이 없다고 나오면 Orca 의 명령 「한글 편집기: AI 스킬 다시 설치」를 실행해 달라고 한다.
+`check` 가 `"ok": true` 면 그대로 진행한다. `ok` 가 `false` 면 나온 글을 사용자에게 그대로 알리고 멈춘다(Python 으로 대신 만들지는 사용자가 정한다). {{NO_NODE}} 엔진 파일이 없다고 나오면 Orca 의 명령 「Hwpx Cowork Editor: AI 스킬 다시 설치」를 실행해 달라고 한다.
 
 명령은 늘 같은 작업 폴더에서 부른다. 연 문서의 상태는 작업 폴더의 `.hwpx-editor/` 에 두므로(`check` 의 `work`) 명령을 따로 불러도 이어진다. `check` 의 `store` 가 `temp` 면 그 폴더에 쓸 수 없어 임시 폴더를 쓰는 것이다. 결과 파일은 사용자가 말한 자리, 말이 없으면 원본 옆에 새 이름으로 저장한다. PowerShell 에서 JSON 인자(`--args`·`--at`)는 작은따옴표로 감싸고 빈칸 없이 적는다. 편집할 내용은 늘 UTF-8 JSON 파일로 적어 준다.
 
