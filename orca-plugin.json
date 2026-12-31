@@ -1,0 +1,51 @@
+{
+  "manifestVersion": 2,
+  "id": "hwpx-editor",
+  "name": "Hwpx Cowork 한글 편집기",
+  "version": "1.0.1",
+  "description": "HWPX 한글 문서를 Orca 탭에서 쪽 모양 그대로 고치고, Orca 의 AI 도 읽고 고치고 새로 만들게 합니다. PDF 를 HWPX 로 바꿉니다. Edit Korean .hwpx documents in an Orca tab, let agents edit them, and convert PDF to HWPX. Works offline.",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/nagmint12/orca-hwpx-editor",
+  "icon": "assets/icon.png",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "main.mjs",
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "hwpx",
+        "title": "한글 편집기",
+        "icon": "assets/icon.png",
+        "extensions": [
+          ".hwpx"
+        ],
+        "entry": "editor/hwpx.html",
+        "priority": "default",
+        "contentKind": "bytes",
+        "frame": "isolated"
+      }
+    ],
+    "commands": [
+      {
+        "id": "install",
+        "title": "한글 편집기: AI 스킬 다시 설치 (reinstall AI skill)"
+      },
+      {
+        "id": "remove",
+        "title": "한글 편집기: AI 스킬 제거 (remove AI skill)"
+      }
+    ],
+    "statusBarItems": [
+      {
+        "id": "state",
+        "text": "한글 편집 준비 중",
+        "icon": "file-text",
+        "tooltip": "한글 편집 스킬을 설치하는 중",
+        "command": "install"
+      }
+    ]
+  }
+}

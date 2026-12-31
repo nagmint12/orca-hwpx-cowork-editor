@@ -1,0 +1,8531 @@
+{
+ "요지 상자": {
+  "kind": "fixed",
+  "width_mm": 170,
+  "col_widths_mm": [
+   170
+  ],
+  "align": "LEFT",
+  "rows": 1,
+  "cols": 1,
+  "merges": [],
+  "cells": [
+   [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "NONE 0.1 #000000",
+      "top": "NONE 0.1 #000000",
+      "bottom": "NONE 0.1 #000000"
+     },
+     "fill": "#F0F0F0",
+     "valign": "CENTER",
+     "height_mm": 35.87,
+     "style": "보고서상세 요지 상자 글",
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 11,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#254F76",
+      "ratioPct": 100,
+      "spacingPct": 1,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "LEFT",
+      "lineSpacing": {
+       "type": "FIXED",
+       "value": 17
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 7.09,
+      "leftMarginPt": 5.67,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 1.99,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ]
+  ],
+  "row_heights_mm": [
+   35.87
+  ],
+  "header_rows": 0,
+  "treat_as_char": false,
+  "page_break": "CELL",
+  "repeat_header": false,
+  "table_box": {
+   "in_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "out_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 16.718
+   },
+   "lines": {
+    "left": "NONE 0.1 #000000",
+    "right": "NONE 0.1 #000000",
+    "top": "NONE 0.1 #000000",
+    "bottom": "NONE 0.1 #000000"
+   }
+  },
+  "text_cells": [
+   {
+    "at": "r0c0",
+    "style": "보고서상세 요지 상자 글"
+   }
+  ]
+ },
+ "설명 상자": {
+  "kind": "fixed",
+  "width_mm": 125.998,
+  "col_widths_mm": [
+   125.998
+  ],
+  "align": "LEFT",
+  "rows": 1,
+  "cols": 1,
+  "merges": [],
+  "cells": [
+   [
+    {
+     "lines": {
+      "left": "SOLID 0.2 #9C9480",
+      "right": "SOLID 0.2 #9C9480",
+      "top": "SOLID 0.2 #9C9480",
+      "bottom": "SOLID 0.2 #9C9480"
+     },
+     "valign": "CENTER",
+     "height_mm": 47.523,
+     "style": "보고서상세 설명 상자 항목",
+     "char": {
+      "font": "KoPub돋움체 Light",
+      "sizePt": 9.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 100,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "LEFT",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 8.5,
+      "indentPt": 0,
+      "leftMarginPt": 0.57,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 1.799,
+      "right": 1.799,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ]
+  ],
+  "row_heights_mm": [
+   47.523
+  ],
+  "header_rows": 0,
+  "treat_as_char": false,
+  "page_break": "CELL",
+  "repeat_header": false,
+  "table_box": {
+   "in_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "out_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 11.599
+   },
+   "lines": {
+    "left": "NONE 0.1 #000000",
+    "right": "NONE 0.1 #000000",
+    "top": "NONE 0.1 #000000",
+    "bottom": "NONE 0.1 #000000"
+   }
+  },
+  "text_cells": [
+   {
+    "at": "r0c0",
+    "style": "보고서상세 설명 상자 항목"
+   }
+  ]
+ },
+ "자료 표 전폭": {
+  "kind": "grid",
+  "width_mm": 170,
+  "col_widths_mm": [
+   26,
+   36.001,
+   36.001,
+   36.001,
+   35.997
+  ],
+  "align": "LEFT",
+  "cols": 5,
+  "header_rows": 1,
+  "header": [
+   {
+    "height_mm": 4.999,
+    "cells": [
+     {
+      "lines": {
+       "left": "NONE 0.1 #000000",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "style": "보고서상세 표 머리",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": 0,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "style": "보고서상세 표 머리",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": 0,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "style": "보고서상세 표 머리",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": 0,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "style": "보고서상세 표 머리",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": 0,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "NONE 0.1 #000000",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "style": "보고서상세 표 머리",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": 0,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     }
+    ]
+   }
+  ],
+  "body": {
+   "height_mm": 6.682,
+   "cells": [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": -3,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -3,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "LEFT",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 133
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": -9.09,
+      "leftMarginPt": 15.56,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -3,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 133
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -3,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "LEFT",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 133
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": -10.88,
+      "leftMarginPt": 18.94,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 133
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ]
+  },
+  "bottom_lines": [
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B"
+  ],
+  "treat_as_char": false,
+  "page_break": "CELL",
+  "repeat_header": false,
+  "table_box": {
+   "in_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "out_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 17.247
+   },
+   "lines": {
+    "left": "NONE 0.1 #000000",
+    "right": "NONE 0.1 #000000",
+    "top": "NONE 0.1 #000000",
+    "bottom": "NONE 0.1 #000000"
+   }
+  }
+ },
+ "자료 표 전폭 총계": {
+  "kind": "grid",
+  "width_mm": 170,
+  "col_widths_mm": [
+   18.002,
+   37.998,
+   38.001,
+   38.001,
+   37.998
+  ],
+  "align": "LEFT",
+  "cols": 5,
+  "header_rows": 1,
+  "header": [
+   {
+    "height_mm": 8.244,
+    "cells": [
+     {
+      "lines": {
+       "left": "NONE 0.1 #000000",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "style": "보고서상세 표 머리",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": 0,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -2,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 133
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -2,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "LEFT",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 133
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": -10.35,
+       "leftMarginPt": 25.08,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -3,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "LEFT",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 133
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 1,
+       "leftMarginPt": 35.43,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "NONE 0.1 #000000",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -2,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "LEFT",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 133
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 2.81,
+       "leftMarginPt": 33.8,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     }
+    ]
+   }
+  ],
+  "body": {
+   "height_mm": 7.68,
+   "cells": [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "style": "보고서상세 표 구분 칸",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ]
+  },
+  "total": {
+   "height_mm": 7.68,
+   "cells": [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "style": "보고서상세 표 구분 칸",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ]
+  },
+  "bottom_lines": [
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B"
+  ],
+  "treat_as_char": false,
+  "page_break": "CELL",
+  "repeat_header": false,
+  "table_box": {
+   "in_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "out_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 2.671
+   },
+   "lines": {
+    "left": "NONE 0.1 #000000",
+    "right": "NONE 0.1 #000000",
+    "top": "NONE 0.1 #000000",
+    "bottom": "NONE 0.1 #000000"
+   }
+  }
+ },
+ "자료 표 본문 폭 총계": {
+  "kind": "grid",
+  "width_mm": 125.998,
+  "col_widths_mm": [
+   17.999,
+   36.001,
+   36.001,
+   35.997
+  ],
+  "align": "JUSTIFY",
+  "cols": 4,
+  "header_rows": 1,
+  "header": [
+   {
+    "height_mm": 8.244,
+    "cells": [
+     {
+      "lines": {
+       "left": "NONE 0.1 #000000",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "style": "보고서상세 표 머리",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": 0,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -2,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "LEFT",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 133
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": -14.01,
+       "leftMarginPt": 17.74,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -2,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "LEFT",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 133
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": -17.36,
+       "leftMarginPt": 22.24,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "NONE 0.1 #000000",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -3,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "LEFT",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 133
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": -6,
+       "leftMarginPt": 33.78,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     }
+    ]
+   }
+  ],
+  "body": {
+   "height_mm": 7.68,
+   "cells": [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "style": "보고서상세 표 구분 칸",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ]
+  },
+  "total": {
+   "height_mm": 7.684,
+   "cells": [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "style": "보고서상세 표 구분 칸",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ]
+  },
+  "bottom_lines": [
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B"
+  ],
+  "treat_as_char": false,
+  "page_break": "CELL",
+  "repeat_header": false,
+  "table_box": {
+   "in_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "out_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 10.368
+   },
+   "lines": {
+    "left": "NONE 0.1 #000000",
+    "right": "NONE 0.1 #000000",
+    "top": "NONE 0.1 #000000",
+    "bottom": "NONE 0.1 #000000"
+   }
+  }
+ },
+ "자료 표 본문 폭 연도": {
+  "kind": "grid",
+  "width_mm": 125.998,
+  "col_widths_mm": [
+   23.999,
+   34.001,
+   33.997,
+   34.001
+  ],
+  "align": "LEFT",
+  "cols": 4,
+  "header_rows": 1,
+  "header": [
+   {
+    "height_mm": 4.999,
+    "cells": [
+     {
+      "lines": {
+       "left": "NONE 0.1 #000000",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "style": "보고서상세 표 머리",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": 0,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -3,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -2,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "NONE 0.1 #000000",
+       "top": "NONE 0.1 #000000",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "style": "보고서상세 표 머리",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": 0,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     }
+    ]
+   }
+  ],
+  "body": {
+   "height_mm": 8.682,
+   "cells": [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ]
+  },
+  "bottom_lines": [
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B"
+  ],
+  "treat_as_char": false,
+  "page_break": "CELL",
+  "repeat_header": false,
+  "table_box": {
+   "in_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "out_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 2.667
+   },
+   "lines": {
+    "left": "NONE 0.1 #000000",
+    "right": "NONE 0.1 #000000",
+    "top": "NONE 0.1 #000000",
+    "bottom": "NONE 0.1 #000000"
+   }
+  }
+ },
+ "자료 표 두 줄 머리": {
+  "kind": "grid",
+  "width_mm": 170,
+  "col_widths_mm": [
+   20.002,
+   24.998,
+   25.001,
+   24.998,
+   25.001,
+   25.001,
+   24.998
+  ],
+  "align": "JUSTIFY",
+  "cols": 7,
+  "header_rows": 2,
+  "header": [
+   {
+    "height_mm": 8.244,
+    "cells": [
+     {
+      "lines": {
+       "left": "NONE 0.1 #000000",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "SOLID 0.1 #85878B"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "style": "보고서상세 표 머리",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": 0,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "SOLID 0.2 #FFFFFF"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -2,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "LEFT",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 133
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": -5.86,
+       "leftMarginPt": 29.73,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "SOLID 0.2 #FFFFFF"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -2,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "LEFT",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 133
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": -5.86,
+       "leftMarginPt": 29.73,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "SOLID 0.2 #FFFFFF"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -3,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "LEFT",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 133
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": -5,
+       "leftMarginPt": 30.59,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "SOLID 0.2 #FFFFFF"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -3,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "LEFT",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 133
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": -5,
+       "leftMarginPt": 30.59,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "NONE 0.1 #000000",
+       "top": "NONE 0.1 #000000",
+       "bottom": "SOLID 0.2 #FFFFFF"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -2,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 133
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "NONE 0.1 #000000",
+       "top": "NONE 0.1 #000000",
+       "bottom": "SOLID 0.2 #FFFFFF"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -2,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 133
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     }
+    ]
+   },
+   {
+    "height_mm": 5.002,
+    "cells": [
+     {
+      "lines": {
+       "left": "NONE 0.1 #000000",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "NONE 0.1 #000000",
+       "bottom": "SOLID 0.1 #85878B"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "style": "보고서상세 표 머리",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": 0,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "SOLID 0.2 #FFFFFF",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "style": "보고서상세 표 머리",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": 0,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "SOLID 0.2 #FFFFFF",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -2,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "SOLID 0.2 #FFFFFF",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "style": "보고서상세 표 머리",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": 0,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "SOLID 0.2 #FFFFFF",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -2,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "SOLID 0.25 #FFFFFF",
+       "top": "SOLID 0.2 #FFFFFF",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "style": "보고서상세 표 머리",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": 0,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     },
+     {
+      "lines": {
+       "left": "SOLID 0.25 #FFFFFF",
+       "right": "NONE 0.1 #000000",
+       "top": "SOLID 0.2 #FFFFFF",
+       "bottom": "NONE 0.1 #000000"
+      },
+      "fill": "#9C9480",
+      "valign": "CENTER",
+      "char": {
+       "font": "KoPub돋움체 Bold",
+       "sizePt": 7.5,
+       "bold": false,
+       "italic": false,
+       "underline": false,
+       "color": "#FFFFFF",
+       "ratioPct": 98,
+       "spacingPct": -2,
+       "fontSpace": true
+      },
+      "paragraph": {
+       "align": "CENTER",
+       "lineSpacing": {
+        "type": "PERCENT",
+        "value": 100
+       },
+       "spaceBeforePt": 0,
+       "spaceAfterPt": 0,
+       "indentPt": 0,
+       "leftMarginPt": 0,
+       "rightMarginPt": 0
+      },
+      "padding_mm": {
+       "left": 0,
+       "right": 0,
+       "top": 0.497,
+       "bottom": 0.497
+      }
+     }
+    ]
+   }
+  ],
+  "body": {
+   "height_mm": 7.68,
+   "cells": [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "style": "보고서상세 표 구분 칸",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -6,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -6,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -6,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ]
+  },
+  "total": {
+   "height_mm": 7.684,
+   "cells": [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "style": "보고서상세 표 구분 칸",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -6,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -6,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ]
+  },
+  "header_merges": [
+   "r0c0:r1c0",
+   "r0c1:r0c2",
+   "r0c3:r0c4",
+   "r0c5:r0c6"
+  ],
+  "bottom_lines": [
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B",
+   "SOLID 0.4 #85878B"
+  ],
+  "treat_as_char": false,
+  "page_break": "CELL",
+  "repeat_header": false,
+  "table_box": {
+   "in_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "out_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 10.442
+   },
+   "lines": {
+    "left": "NONE 0.1 #000000",
+    "right": "NONE 0.1 #000000",
+    "top": "NONE 0.1 #000000",
+    "bottom": "NONE 0.1 #000000"
+   }
+  }
+ },
+ "자료 표 수와 비율": {
+  "kind": "fixed",
+  "width_mm": 170,
+  "col_widths_mm": [
+   26,
+   22.003,
+   13.998,
+   21.999,
+   14.002,
+   21.999,
+   14.002,
+   21.999,
+   13.998
+  ],
+  "align": "JUSTIFY",
+  "rows": 5,
+  "cols": 9,
+  "merges": [
+   "r0c0:r1c0",
+   "r0c1:r0c4",
+   "r0c5:r0c8",
+   "r1c1:r1c2",
+   "r1c3:r1c4",
+   "r1c5:r1c6",
+   "r1c7:r1c8"
+  ],
+  "cells": [
+   [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.25 #FFFFFF",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 10.001,
+     "style": "보고서상세 표 머리",
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.25 #FFFFFF",
+      "right": "SOLID 0.25 #FFFFFF",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.2 #FFFFFF"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 4.999,
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": -2,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    null,
+    null,
+    null,
+    {
+     "lines": {
+      "left": "SOLID 0.25 #FFFFFF",
+      "right": "NONE 0.1 #000000",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.2 #FFFFFF"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 4.999,
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": -2,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    null,
+    null,
+    null
+   ],
+   [
+    null,
+    {
+     "lines": {
+      "left": "SOLID 0.25 #FFFFFF",
+      "right": "SOLID 0.25 #FFFFFF",
+      "top": "SOLID 0.2 #FFFFFF",
+      "bottom": "NONE 0.1 #000000"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 5.002,
+     "style": "보고서상세 표 머리",
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    null,
+    {
+     "lines": {
+      "left": "SOLID 0.25 #FFFFFF",
+      "right": "SOLID 0.25 #FFFFFF",
+      "top": "SOLID 0.2 #FFFFFF",
+      "bottom": "NONE 0.1 #000000"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 5.002,
+     "style": "보고서상세 표 머리",
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    null,
+    {
+     "lines": {
+      "left": "SOLID 0.25 #FFFFFF",
+      "right": "SOLID 0.25 #FFFFFF",
+      "top": "SOLID 0.2 #FFFFFF",
+      "bottom": "NONE 0.1 #000000"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 5.002,
+     "style": "보고서상세 표 머리",
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    null,
+    {
+     "lines": {
+      "left": "SOLID 0.25 #FFFFFF",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.2 #FFFFFF",
+      "bottom": "NONE 0.1 #000000"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 5.002,
+     "style": "보고서상세 표 머리",
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    null
+   ],
+   [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 구분 칸",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ],
+   [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "style": "보고서상세 표 구분 칸",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ],
+   [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 구분 칸",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ]
+  ],
+  "row_heights_mm": [
+   4.999,
+   5.002,
+   8.682,
+   8.678,
+   8.682
+  ],
+  "header_rows": 2,
+  "treat_as_char": false,
+  "page_break": "CELL",
+  "repeat_header": false,
+  "table_box": {
+   "in_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "out_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 10.368
+   },
+   "lines": {
+    "left": "NONE 0.1 #000000",
+    "right": "NONE 0.1 #000000",
+    "top": "NONE 0.1 #000000",
+    "bottom": "NONE 0.1 #000000"
+   }
+  },
+  "text_cells": [
+   {
+    "at": "r0c0",
+    "style": "보고서상세 표 머리"
+   },
+   {
+    "at": "r0c1"
+   },
+   {
+    "at": "r0c5"
+   },
+   {
+    "at": "r1c1",
+    "style": "보고서상세 표 머리"
+   },
+   {
+    "at": "r1c3",
+    "style": "보고서상세 표 머리"
+   },
+   {
+    "at": "r1c5",
+    "style": "보고서상세 표 머리"
+   },
+   {
+    "at": "r1c7",
+    "style": "보고서상세 표 머리"
+   },
+   {
+    "at": "r2c0",
+    "style": "보고서상세 표 구분 칸"
+   },
+   {
+    "at": "r2c1",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r2c2"
+   },
+   {
+    "at": "r2c3",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r2c4"
+   },
+   {
+    "at": "r2c5",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r2c6"
+   },
+   {
+    "at": "r2c7",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r2c8"
+   },
+   {
+    "at": "r3c0",
+    "style": "보고서상세 표 구분 칸"
+   },
+   {
+    "at": "r3c1",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r3c2"
+   },
+   {
+    "at": "r3c3",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r3c4"
+   },
+   {
+    "at": "r3c5",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r3c6"
+   },
+   {
+    "at": "r3c7",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r3c8"
+   },
+   {
+    "at": "r4c0",
+    "style": "보고서상세 표 구분 칸"
+   },
+   {
+    "at": "r4c1",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r4c2"
+   },
+   {
+    "at": "r4c3",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r4c4"
+   },
+   {
+    "at": "r4c5",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r4c6"
+   },
+   {
+    "at": "r4c7"
+   },
+   {
+    "at": "r4c8"
+   }
+  ]
+ },
+ "자료 표 묶음 소계": {
+  "kind": "fixed",
+  "width_mm": 170,
+  "col_widths_mm": [
+   28,
+   30,
+   28,
+   28,
+   28,
+   28
+  ],
+  "align": "JUSTIFY",
+  "rows": 9,
+  "cols": 6,
+  "merges": [
+   "r0c0:r0c1",
+   "r0c2:r0c3",
+   "r0c4:r0c5",
+   "r1c0:r4c0",
+   "r5c0:r7c0",
+   "r8c0:r8c1"
+  ],
+  "cells": [
+   [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.25 #FFFFFF",
+      "top": "NONE 0.1 #000000",
+      "bottom": "NONE 0.1 #000000"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 5.002,
+     "style": "보고서상세 표 머리",
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    null,
+    {
+     "lines": {
+      "left": "SOLID 0.25 #FFFFFF",
+      "right": "SOLID 0.25 #FFFFFF",
+      "top": "NONE 0.1 #000000",
+      "bottom": "NONE 0.1 #000000"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 5.002,
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": 11,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    null,
+    {
+     "lines": {
+      "left": "SOLID 0.25 #FFFFFF",
+      "right": "NONE 0.1 #000000",
+      "top": "NONE 0.1 #000000",
+      "bottom": "NONE 0.1 #000000"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 5.002,
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": -2,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    null
+   ],
+   [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "height_mm": 34.724,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": -3,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -3,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -6,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -6,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ],
+   [
+    null,
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -3,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -6,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ],
+   [
+    null,
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -3,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -6,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ],
+   [
+    null,
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ],
+   [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "height_mm": 26.042,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": -3,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ],
+   [
+    null,
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -3,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ],
+   [
+    null,
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ],
+   [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 구분 칸",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    null,
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#F2F2F2",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ]
+  ],
+  "row_heights_mm": [
+   5.002,
+   8.678,
+   8.682,
+   8.682,
+   8.682,
+   8.682,
+   8.678,
+   8.682,
+   8.682
+  ],
+  "header_rows": 0,
+  "treat_as_char": false,
+  "page_break": "CELL",
+  "repeat_header": false,
+  "table_box": {
+   "in_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "out_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 12.044
+   },
+   "lines": {
+    "left": "NONE 0.1 #000000",
+    "right": "NONE 0.1 #000000",
+    "top": "NONE 0.1 #000000",
+    "bottom": "NONE 0.1 #000000"
+   }
+  },
+  "text_cells": [
+   {
+    "at": "r0c0",
+    "style": "보고서상세 표 머리"
+   },
+   {
+    "at": "r0c2"
+   },
+   {
+    "at": "r0c4"
+   },
+   {
+    "at": "r1c0"
+   },
+   {
+    "at": "r1c1"
+   },
+   {
+    "at": "r1c2"
+   },
+   {
+    "at": "r1c3"
+   },
+   {
+    "at": "r1c4"
+   },
+   {
+    "at": "r1c5"
+   },
+   {
+    "at": "r2c1"
+   },
+   {
+    "at": "r2c2",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r2c3"
+   },
+   {
+    "at": "r2c4"
+   },
+   {
+    "at": "r2c5"
+   },
+   {
+    "at": "r3c1"
+   },
+   {
+    "at": "r3c2",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r3c3"
+   },
+   {
+    "at": "r3c4"
+   },
+   {
+    "at": "r3c5"
+   },
+   {
+    "at": "r4c1"
+   },
+   {
+    "at": "r4c2",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r4c3"
+   },
+   {
+    "at": "r4c4"
+   },
+   {
+    "at": "r4c5"
+   },
+   {
+    "at": "r5c0"
+   },
+   {
+    "at": "r5c1"
+   },
+   {
+    "at": "r5c2",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r5c3"
+   },
+   {
+    "at": "r5c4"
+   },
+   {
+    "at": "r5c5"
+   },
+   {
+    "at": "r6c1"
+   },
+   {
+    "at": "r6c2"
+   },
+   {
+    "at": "r6c3"
+   },
+   {
+    "at": "r6c4"
+   },
+   {
+    "at": "r6c5"
+   },
+   {
+    "at": "r7c1"
+   },
+   {
+    "at": "r7c2",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r7c3"
+   },
+   {
+    "at": "r7c4"
+   },
+   {
+    "at": "r7c5"
+   },
+   {
+    "at": "r8c0",
+    "style": "보고서상세 표 구분 칸"
+   },
+   {
+    "at": "r8c2",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r8c3"
+   },
+   {
+    "at": "r8c4"
+   },
+   {
+    "at": "r8c5"
+   }
+  ]
+ },
+ "자료 표 강조 행": {
+  "kind": "fixed",
+  "width_mm": 125.434,
+  "col_widths_mm": [
+   17.773,
+   27.002,
+   26.998,
+   27.002,
+   26.659
+  ],
+  "align": "LEFT",
+  "rows": 8,
+  "cols": 5,
+  "merges": [
+   "r0c0:r1c0",
+   "r0c1:r1c1",
+   "r0c2:r0c4"
+  ],
+  "cells": [
+   [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.25 #FFFFFF",
+      "top": "NONE 0.1 #000000",
+      "bottom": "NONE 0.1 #000000"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 9.998,
+     "style": "보고서상세 표 머리",
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.25 #FFFFFF",
+      "right": "SOLID 0.25 #FFFFFF",
+      "top": "NONE 0.1 #000000",
+      "bottom": "NONE 0.1 #000000"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 9.998,
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": -2,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "LEFT",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 133
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": -6.99,
+      "leftMarginPt": 10.85,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.25 #FFFFFF",
+      "right": "NONE 0.1 #000000",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.2 #FFFFFF"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 4.999,
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": -2,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    null,
+    null
+   ],
+   [
+    null,
+    null,
+    {
+     "lines": {
+      "left": "SOLID 0.25 #FFFFFF",
+      "right": "SOLID 0.25 #FFFFFF",
+      "top": "SOLID 0.2 #FFFFFF",
+      "bottom": "NONE 0.1 #000000"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 4.999,
+     "style": "보고서상세 표 머리",
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.25 #FFFFFF",
+      "right": "SOLID 0.25 #FFFFFF",
+      "top": "SOLID 0.2 #FFFFFF",
+      "bottom": "NONE 0.1 #000000"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 4.999,
+     "style": "보고서상세 표 머리",
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.25 #FFFFFF",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.2 #FFFFFF",
+      "bottom": "NONE 0.1 #000000"
+     },
+     "fill": "#9C9480",
+     "valign": "CENTER",
+     "height_mm": 4.999,
+     "style": "보고서상세 표 머리",
+     "char": {
+      "font": "KoPub돋움체 Bold",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#FFFFFF",
+      "ratioPct": 98,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ],
+   [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "NONE 0.1 #000000",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ],
+   [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.682,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ],
+   [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #FF7E43"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "height_mm": 1.238,
+     "char": {
+      "font": "KoPub돋움체 Light",
+      "sizePt": 3,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#000000",
+      "ratioPct": 100,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "LEFT",
+      "lineSpacing": {
+       "type": "FIXED",
+       "value": 1
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #FF7E43"
+     },
+     "valign": "CENTER",
+     "height_mm": 1.238,
+     "char": {
+      "font": "KoPub돋움체 Light",
+      "sizePt": 3,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#000000",
+      "ratioPct": 100,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "LEFT",
+      "lineSpacing": {
+       "type": "FIXED",
+       "value": 1
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #FF7E43"
+     },
+     "valign": "CENTER",
+     "height_mm": 1.238,
+     "char": {
+      "font": "KoPub돋움체 Light",
+      "sizePt": 3,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#000000",
+      "ratioPct": 100,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "LEFT",
+      "lineSpacing": {
+       "type": "FIXED",
+       "value": 1
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #FF7E43"
+     },
+     "valign": "CENTER",
+     "height_mm": 1.238,
+     "char": {
+      "font": "KoPub돋움체 Light",
+      "sizePt": 3,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#000000",
+      "ratioPct": 100,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "LEFT",
+      "lineSpacing": {
+       "type": "FIXED",
+       "value": 1
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #FF7E43"
+     },
+     "valign": "CENTER",
+     "height_mm": 1.238,
+     "char": {
+      "font": "KoPub돋움체 Light",
+      "sizePt": 3,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#000000",
+      "ratioPct": 100,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "LEFT",
+      "lineSpacing": {
+       "type": "FIXED",
+       "value": 1
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+     }
+    }
+   ],
+   [
+    {
+     "lines": {
+      "left": "SOLID 0.4 #FF7E43",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.4 #FF7E43",
+      "bottom": "SOLID 0.4 #FF7E43"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "height_mm": 6.248,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.4 #FF7E43",
+      "bottom": "SOLID 0.4 #FF7E43"
+     },
+     "valign": "CENTER",
+     "height_mm": 6.248,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.4 #FF7E43",
+      "bottom": "SOLID 0.4 #FF7E43"
+     },
+     "valign": "CENTER",
+     "height_mm": 6.248,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.4 #FF7E43",
+      "bottom": "SOLID 0.4 #FF7E43"
+     },
+     "valign": "CENTER",
+     "height_mm": 6.248,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -6,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.4 #FF7E43",
+      "top": "SOLID 0.4 #FF7E43",
+      "bottom": "SOLID 0.4 #FF7E43"
+     },
+     "valign": "CENTER",
+     "height_mm": 6.248,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ],
+   [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.4 #FF7E43",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "height_mm": 1.196,
+     "char": {
+      "font": "KoPub돋움체 Light",
+      "sizePt": 3,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#000000",
+      "ratioPct": 100,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "LEFT",
+      "lineSpacing": {
+       "type": "FIXED",
+       "value": 1
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.4 #FF7E43",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 1.196,
+     "char": {
+      "font": "KoPub돋움체 Light",
+      "sizePt": 3,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#000000",
+      "ratioPct": 100,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "LEFT",
+      "lineSpacing": {
+       "type": "FIXED",
+       "value": 1
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.4 #FF7E43",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 1.196,
+     "char": {
+      "font": "KoPub돋움체 Light",
+      "sizePt": 3,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#000000",
+      "ratioPct": 100,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "LEFT",
+      "lineSpacing": {
+       "type": "FIXED",
+       "value": 1
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.4 #FF7E43",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 1.196,
+     "char": {
+      "font": "KoPub돋움체 Light",
+      "sizePt": 3,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#000000",
+      "ratioPct": 100,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "LEFT",
+      "lineSpacing": {
+       "type": "FIXED",
+       "value": 1
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.4 #FF7E43",
+      "bottom": "SOLID 0.1 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 1.196,
+     "char": {
+      "font": "KoPub돋움체 Light",
+      "sizePt": 3,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#000000",
+      "ratioPct": 100,
+      "spacingPct": 0,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "LEFT",
+      "lineSpacing": {
+       "type": "FIXED",
+       "value": 1
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+     }
+    }
+   ],
+   [
+    {
+     "lines": {
+      "left": "NONE 0.1 #000000",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "fill": "#EFEFEA",
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 98,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -6,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "SOLID 0.1 #85878B",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -5,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    },
+    {
+     "lines": {
+      "left": "SOLID 0.1 #85878B",
+      "right": "NONE 0.1 #000000",
+      "top": "SOLID 0.1 #85878B",
+      "bottom": "SOLID 0.4 #85878B"
+     },
+     "valign": "CENTER",
+     "height_mm": 8.678,
+     "style": "보고서상세 표 본문",
+     "char": {
+      "font": "KoPub돋움체 Medium",
+      "sizePt": 7.5,
+      "bold": false,
+      "italic": false,
+      "underline": false,
+      "color": "#2C2E35",
+      "ratioPct": 97,
+      "spacingPct": -4,
+      "fontSpace": true
+     },
+     "paragraph": {
+      "align": "CENTER",
+      "lineSpacing": {
+       "type": "PERCENT",
+       "value": 100
+      },
+      "spaceBeforePt": 0,
+      "spaceAfterPt": 0,
+      "indentPt": 0,
+      "leftMarginPt": 0,
+      "rightMarginPt": 0
+     },
+     "padding_mm": {
+      "left": 0,
+      "right": 0,
+      "top": 0.497,
+      "bottom": 0.497
+     }
+    }
+   ]
+  ],
+  "row_heights_mm": [
+   4.999,
+   4.999,
+   8.682,
+   8.682,
+   1.238,
+   6.248,
+   1.196,
+   8.678
+  ],
+  "header_rows": 2,
+  "treat_as_char": false,
+  "page_break": "CELL",
+  "repeat_header": false,
+  "table_box": {
+   "in_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 0
+   },
+   "out_margin_mm": {
+    "left": 0,
+    "right": 0,
+    "top": 0,
+    "bottom": 2.762
+   },
+   "lines": {
+    "left": "NONE 0.1 #000000",
+    "right": "NONE 0.1 #000000",
+    "top": "NONE 0.1 #000000",
+    "bottom": "NONE 0.1 #000000"
+   }
+  },
+  "text_cells": [
+   {
+    "at": "r0c0",
+    "style": "보고서상세 표 머리"
+   },
+   {
+    "at": "r0c1"
+   },
+   {
+    "at": "r0c2"
+   },
+   {
+    "at": "r1c2",
+    "style": "보고서상세 표 머리"
+   },
+   {
+    "at": "r1c3",
+    "style": "보고서상세 표 머리"
+   },
+   {
+    "at": "r1c4",
+    "style": "보고서상세 표 머리"
+   },
+   {
+    "at": "r2c0"
+   },
+   {
+    "at": "r2c1",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r2c2",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r2c3",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r2c4",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r3c0"
+   },
+   {
+    "at": "r3c1"
+   },
+   {
+    "at": "r3c2",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r3c3"
+   },
+   {
+    "at": "r3c4",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r5c0"
+   },
+   {
+    "at": "r5c1"
+   },
+   {
+    "at": "r5c2",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r5c3"
+   },
+   {
+    "at": "r5c4",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r7c0"
+   },
+   {
+    "at": "r7c1",
+    "style": "보고서상세 표 본문"
+   },
+   {
+    "at": "r7c2"
+   },
+   {
+    "at": "r7c3"
+   },
+   {
+    "at": "r7c4",
+    "style": "보고서상세 표 본문"
+   }
+  ]
+ }
+}

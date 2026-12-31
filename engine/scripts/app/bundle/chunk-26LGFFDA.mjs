@@ -1,0 +1,2 @@
+import{createRequire as __cr}from'node:module';import{fileURLToPath as __fu}from'node:url';import{dirname as __pd}from'node:path';const require=__cr(import.meta.url);
+import e from"node:fs";import i from"node:path";function c(r){try{e.unlinkSync(r)}catch(n){if(n.code!=="ENOENT")throw n}}function t(r){let n;try{n=e.lstatSync(r)}catch(o){if(o.code==="ENOENT")return;throw o}if(!n.isDirectory()){c(r);return}for(let o of e.readdirSync(r))t(i.join(r,o));e.rmdirSync(r)}export{c as a,t as b};

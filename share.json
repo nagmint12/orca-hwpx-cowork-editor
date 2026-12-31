@@ -1,0 +1,48 @@
+{
+ "scripts/app/fonts/NotoSansSymbols2-Regular.woff2": [
+  [
+   "editor/fonts/NotoSansSymbols2-Regular.woff2",
+   0
+  ]
+ ],
+ "scripts/app/fonts/Pretendard-Bold.woff2": [
+  [
+   "editor/fonts/Pretendard-Bold.woff2",
+   0
+  ]
+ ],
+ "scripts/app/fonts/Pretendard-Regular.woff2": [
+  [
+   "editor/fonts/Pretendard-Regular.woff2",
+   0
+  ]
+ ],
+ "scripts/app/fonts/RHWPPublicBatang-Hanja.woff2": [
+  [
+   "editor/fonts/RHWPPublicBatang-Hanja.woff2",
+   0
+  ]
+ ],
+ "scripts/app/studio/dist/fonts/NotoSerifKR-Bold.woff2": [
+  [
+   "editor/fonts/NotoSerifKR-Bold.woff2",
+   0
+  ]
+ ],
+ "scripts/app/studio/dist/fonts/NotoSerifKR-Regular.woff2": [
+  [
+   "editor/fonts/NotoSerifKR-Regular.woff2",
+   0
+  ]
+ ],
+ "scripts/app/vendor/rhwp/pkg/rhwp_bg.wasm": [
+  [
+   "editor/assets/rhwp-engine.1.wasm",
+   30
+  ],
+  [
+   "editor/assets/rhwp-engine.2.wasm",
+   30
+  ]
+ ]
+}
