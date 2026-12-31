@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "hwpx-cowork-editor",
   "name": "Hwpx Cowork Editor",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "HWPX 한글 문서를 Orca 탭에서 쪽 모양 그대로 고치고, Orca 의 AI 도 읽고 고치고 새로 만들게 합니다. PDF 를 HWPX 로 바꿉니다. Edit Korean .hwpx documents in an Orca tab, let agents edit them, and convert PDF to HWPX. Works offline.",
   "license": "Apache-2.0",
   "repository": "https://github.com/nagmint12/orca-hwpx-cowork-editor",
